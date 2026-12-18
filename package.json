@@ -1,0 +1,17 @@
+{
+  "name": "restaurant-management-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack multi-branch Restaurant Management Platform (MERN + Socket.io + Redux Toolkit + Tailwind CSS)",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend start",
+    "build:frontend": "npm --prefix frontend run build",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
